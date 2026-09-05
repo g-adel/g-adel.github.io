@@ -2,7 +2,7 @@
 title: Activism
 permalink: /activism/
 secondary_content: |
-In case you're interested in my work in open knowledge or collective action, you can follow/reach out over [Bluesky](https://bsky.app/profile/{{ site.bluesky_username }}) or personal [email](mailto:g97adel@gmail.com)
+  In case you're interested in my work in open knowledge or collective action, you can follow/reach out over [Bluesky](https://bsky.app/profile/{{ site.bluesky_username }}) or personal [email](mailto:g97adel@gmail.com)
 ---
 
 I partake in several initiatives and activities that aim to improve access to information, knowledge, and resources for all, especially those who need it most. In no particular order, some of the groups or initiatives that I somewhat regularly contribute to are:

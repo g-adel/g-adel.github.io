@@ -98,3 +98,15 @@ If migrating from the old generative art structure, run:
 ```
 
 Then delete the old files and folders as indicated by the script.
+
+## Website analytics
+
+[GoatCounter dashboard](https://g-adel.goatcounter.com) records pageviews for the homepage, content pages, posts, art galleries, and the 404 page. Use the dashboard's date range to view a month and its path filter to inspect a particular page.
+
+The public collection endpoint is set in `_config.yml` as `goatcounter_endpoint`. The shared `_includes/goatcounter.html` is included once by the Golden layout (also inherited by generative projects), and explicitly by the theme-based 404 page. Leave the endpoint empty to disable tracking here.
+
+Tracking is enabled only when `JEKYLL_ENV=production`, which the GitHub Pages publishing workflow already sets. Normal local previews do not load it. The external Scholar redirect pages are not tracked. Ad blockers may prevent pageviews from being counted.
+
+The separately published `g-adel/Kufi` repository uses the same GoatCounter endpoint in its `index.html`, so visits to `/Kufi/` appear in the same dashboard. Changing or disabling the endpoint there requires updating that repository too. Future standalone project sites need the snippet in their own HTML.
+
+Statistics start when tracking is deployed; past visits cannot be reconstructed from GitHub Pages.

@@ -82,3 +82,7 @@ defaults:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+# GoatCounter: public collection endpoint (not an API key).
+# Leave empty to disable analytics; included only in production builds.
+goatcounter_endpoint: "https://g-adel.goatcounter.com/count"
