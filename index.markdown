@@ -24,11 +24,11 @@ secondary_content: |
 
 ## Welcome!
 
-I'm **Gamal Adel (جمال عادل)**, an Egyptian PhD candidate at Leiden University specializing in complex networks. 
+I'm **Gamal Adel (جمال عادل)**, a 3rd year PhD candidate at Leiden University and University of Amsterdam specializing in complex networks. 
 
 ### [Research](/research/) <svg class="icon-external"><use xlink:href="#icon-external"></use></svg>
 
-My work focuses on analyzing community dynamics and movement patterns in temporal, population-scale networks using computational methods. As part of the [PLANET-NL research group](http://www.planetworks.nl), I develop novel analytical methods to understand emergent patterns and self-organization in complex systems. 
+My work focuses on analyzing community dynamics and movement patterns in temporal, large-scale networks using computational methods. As part of the [PLANET-NL research group](http://www.planetworks.nl), I develop novel analytical methods to understand emergent patterns and self-organization in complex systems. 
 <!-- Check out my [research](/research/) page for publications. -->
 
 ### [Activism](/activism/) <svg class="icon-external"><use xlink:href="#icon-external"></use></svg>

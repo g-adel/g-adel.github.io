@@ -11,4 +11,6 @@ I partake in several initiatives and activities that aim to improve access to in
 - [Member of Open Science Community Leiden](https://www.universiteitleiden.nl/open-science-community-leiden)
 - [Member of Open Knowledge Network](https://okfn.org/network/)
 
-
+## Talks
+- **The Science of Network Decentralization**, DWeb Camp, July 2026
+- **Being Each Other's Middlemen: Weaving the Open Science Network**, Open Science Community Leiden, October 2025

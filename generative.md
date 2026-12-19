@@ -2,7 +2,9 @@
 title: Generative Art
 permalink: /generative/
 secondary_content: |
+  I've been making generative art for years. In 2022 I developed and taught an Algorithmic Art Course at the Cocoon Culture Centre, and I've also worked professionally in immersive art spaces.
 
+  You can find more of my work on [Instagram](https://www.instagram.com/_g_adel/).
 ---
 
 # Generative Art

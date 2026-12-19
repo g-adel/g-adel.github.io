@@ -18,9 +18,18 @@ My academic path began at The American University in Cairo (AUC), where I earned
 ## Authored Papers
 - **Gamal Adel**, Eszter Bokányi, Eelke M. Heemskerk, Frank W. Takes. "[Link fraction mixed membership reveals community diversity in aggregated social networks.](https://doi.org/10.1038/s44260-026-00103-0)" *npj Complexity*, 2026.
 
+- **Gamal Adel**, Shrichand Bhuria, Alessandro Catalano, Liber Dorizzi, Leonardo Federici, Theodora Moldovan, Berné Nortier, Chara Deanna Punzal, Giulia de Meijere, Gerardo Iñiguez. "[Preferentiality and bandwidth drive tie activity in online and offline ego networks.](https://arxiv.org/abs/2606.27937)" *arXiv*, 2026.
+
 - Atchuta Srinivas Duddu, **Gamal Adel**, José Camacho-Mateu, Olena Holubowska, Simon A. Rella, Samantha J. Bents, Cécile Viboud, Chelsea L. Hansen, Giulia Pullano, Amanda C. Perofsky. "[Modeling the effects of COVID-19 mobility disruptions on RSV transmission in Seattle, Washington.](https://doi.org/10.1101/2024.09.13.24313667)" *medRxiv*, 2024.
 
 - Youssef Kotb, **Gamal Adel**, M. Serry. "[Shape Memory Alloy Capsule Micropump for Drug Delivery Applications.](https://doi.org/10.3390/mi12050520)" *Micromachines*, 2021.
+
+## Teaching
+- Co-lecturer, Essentials of Mathematics, Data Science and Programming (EMDSP), minor Network Science, Leiden University (2025–2026)
+- Teaching assistant, Social Network Analysis for Computer Scientists (SNACS), Leiden University (2025–2026)
+
+## Community
+- Member of the organising team of [NetPlace](https://netplace.site/about/)
 
 ## Academic Profiles
 
