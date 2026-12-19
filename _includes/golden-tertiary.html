@@ -2,7 +2,16 @@
   {{ page.tertiary_content | markdownify }}
 {% else %}
   <!-- Default tertiary content -->
-  <h3>Latest Updates</h3>
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem;">
+    <h3 style="margin: 0;">Latest</h3>
+    <a href="{{ '/feed.xml' | relative_url }}" title="RSS Feed" style="color: inherit; text-decoration: none; opacity: 0.7; display: flex; transition: opacity 0.2s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 11a9 9 0 0 1 9 9"></path>
+        <path d="M4 4a16 16 0 0 1 16 16"></path>
+        <circle cx="5" cy="19" r="1"></circle>
+      </svg>
+    </a>
+  </div>
   <div style="display: flex; flex-direction: column; gap: 0.8rem;">
     {% for post in site.posts %}
       <a class="tertiary-post-card" href="{{ post.url }}" style="display: block; text-decoration: none; color: inherit; padding: 0.8rem; border: 1px solid #ddd; border-radius: 4px; transition: background-color 0.2s, box-shadow 0.2s;">

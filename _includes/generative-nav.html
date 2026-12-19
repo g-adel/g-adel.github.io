@@ -5,7 +5,8 @@
   {% if project.title != page.title %}
     {% comment %}Get the first media file from this project's folder{% endcomment %}
     {% assign all_gen_files = site.static_files | where_exp: "file", "file.path contains '_generative/'" %}
-    {% assign project_media = all_gen_files | where_exp: "file", "file.name contains project.title" %}
+    {% assign match_name = project.project_name | default: project.title %}
+    {% assign project_media = all_gen_files | where_exp: "file", "file.name contains match_name" %}
     {% assign first_file = project_media | where_exp: "file", "file.extname == '.png' or file.extname == '.jpg' or file.extname == '.gif' or file.extname == '.mp4'" | sort: "name" | first %}
     
     <a href="{{ project.url }}" style="display: flex; gap: 0.8rem; text-decoration: none; color: inherit; padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px; transition: background-color 0.2s, box-shadow 0.2s;">

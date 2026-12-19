@@ -101,25 +101,20 @@
        Fills remaining width (Golden Rectangle)
     */
     .golden-col-left {
-      position: sticky;
-      top: 0;
-      height: 100vh;
       width: calc(100vh * var(--block-ratio) / 1.618);
       flex-shrink: 0;
       display: flex;
       flex-direction: column-reverse; /* Bottom is Secondary */
       min-width: 0;
-      overflow: hidden;
     }
 
     /* 
        REGION 2: Secondary
-       Bottom Left Square. Width = Width of Col. Height = Width.
+       Bottom Left Panel. Fills remaining height.
     */
     .golden-secondary {
       width: 100%;
-      aspect-ratio: var(--block-ratio) / 1;
-      flex-shrink: 0;
+      flex-grow: 1;
       border-top: 2px solid var(--border-color);
       padding: 1.5rem;
       background-color: var(--bg-sec);
@@ -133,7 +128,7 @@
        Ideally a Golden Rectangle (Horizontal).
     */
     .golden-col-top-left {
-      flex-grow: 1;
+      flex: 0 0 calc(100vh - (100vh / 1.618));
       display: flex;
       flex-direction: row-reverse; /* Right part is the Square */
       min-height: 0; /* Critical for passing height to children */
@@ -456,6 +451,7 @@
 
       /* Top Left Group */
       .golden-col-top-left {
+        flex: none; /* remove fixed basis from desktop */
         flex-direction: column;
         height: auto;
         order: 1; /* Very top */

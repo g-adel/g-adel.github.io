@@ -4,7 +4,9 @@ title: "Why Dying Communities Look Their Best"
 date: 2026-04-18
 ---
 
-AsIn JuliacCon 2025, the conference on the Julia programming language, the [Julia User & Developer Survey](https://www.youtube.com/watch?v=Vh69D04zBtk) was presented. It was conducted over 700 Julia users and developers and they've been doing it in a relatively consistent manner for over 7 years now, which makes it useful to gauge the evolution of the Julia user community.
+As someone who tends to be an early adopter, I'm constantly checking whether whatever I'm using will actually survive the adoption period and become sustainable. This is especially the case for my favorite programming language, Julia.
+
+To see how it's faring, I looked at the [Julia User & Developer Survey](https://www.youtube.com/watch?v=Vh69D04zBtk) presented at JuliaCon 2025. It surveyed over 700 Julia users and developers and they've been doing it in a mostly consistent manner for over 7 years now, which makes it useful to gauge the evolution of the Julia user community.
 
 At first, the findings of the survey look very promising: Julia use continues to climb among Julia users, more users report that it's their favorite language, average number of contributions to the ecosystem has been growing, and the average Julia user has more years of experience than ever before. Just from these observations, one might come to the conclusion that the language, ecosystem, and the community have matured and become more integrated.
 
@@ -16,7 +18,7 @@ Luckily, one yearly survey question regarding when the user first started using 
 
 A much starker picture appears when looking at the evolution of this curve. You can think of it as the demographic distribution of the age (years of experience with Julia) of survey respondents each year. Early on (2019 up to 2022) there was a healthy curve sloping down, which means that there was a continuous inflow of new users with the most just being a year prior. However, gradually up to 2023 and then sharply in 2024/25, the fraction of newcoming users is much lower than before (going from over 20% to less than 10%) and is no longer the peak of the age demographic. [^2]
 
-With that picture in mind, reexamining the previous promising statistics from the survey paradoxically reveals instead signs of community decline. When observing such a rise in positive metrics such as user satisfaction and average contributions, it is naturally tempting to assume the ecosystem is improving. However, what is likely actually happening is that the influx of newcomers has dropped off, causing the demographics to skew heavily toward veteran community members who have been committed members for a long time. [^3]
+With that picture in mind, reexamining the previous promising statistics from the survey paradoxically reveals instead signs of community decline. When observing such a rise in positive metrics such as user satisfaction and average contributions, it is naturally tempting to assume the ecosystem is improving. However, what is likely actually happening is that the influx of newcomers has dropped off, causing the demographics to skew heavily toward veteran community members who have been committed members for a long time.
 
 Simply, the positive trends are a form of survivorship bias, where the dwindling rate of newcomers boosts up the average values of engagement level. 
 
@@ -29,5 +31,3 @@ From a population dynamics perspective, when a community suffers from a reductio
 [^1]: It should be noted that no blame is being placed on how the survey results were analyzed or presented. As a commenter on the video rightly pointed out, the presenter was given a measly 15-minute timeslot, making it nearly impossible to dive into complex longitudinal demographic shifts.
 
 [^2]: Alternatively, a declining fraction of newcomers could occur despite a stable influx if the total community size continues to grow. However, such a phenomenon cannot explain by itself the magnitude of newcomers' decline.
-
-[^3]: A counter-argument to this finding is that the userbase is simply maturing. Given that Julia only became available about 15 years ago, the ecosystem may just be abandoning its initial hype cycle and is in the process of settling into a more stable and sustainable community.

@@ -24,7 +24,7 @@ secondary_content: |
 
 ## Welcome!
 
-I'm **Gamal Adel (جمال عادل)**, an Egyptian PhD researcher at Leiden University specializing in network science. 
+I'm **Gamal Adel (جمال عادل)**, an Egyptian PhD candidate at Leiden University specializing in complex networks. 
 
 ### [Research](/research/) <svg class="icon-external"><use xlink:href="#icon-external"></use></svg>
 
@@ -38,5 +38,5 @@ I also attempt to be involved in the activism movement generally described as op
 
 ### [Generative Art](/generative/) <svg class="icon-external"><use xlink:href="#icon-external"></use></svg>
 
-Given how much I'm facinated by complexity and emergence, it's no wonder I've gravitated towards generative (not AI!) artwork. I've been doing it for years and even worked professionally in immersive art spaces for a while. 
+Given how much I'm fascinated by complexity and emergence, it's no wonder I've gravitated towards generative (not AI!) artwork. I've been doing it for years and even worked professionally in immersive art spaces for a while. 
 <!-- You can check out some of my artworks [here](/generative/) or on my [Instagram](https://www.instagram.com/_g_adel/). -->

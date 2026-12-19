@@ -11,7 +11,7 @@ permalink: /about/
     <img src="/assets/Profile Picture.png" alt="Profile Picture" style="width: 200px; height: auto; flex-shrink: 0;">
 </div> -->
 
-Hi! I'm a PhD candidate in complex networks at Leiden University [Computational Network Science Group](https://www.computationalnetworkscience.org/) and guest researcher at University of Amsterdam as part of [PLANET-NL research group](www.planetworks.nl). My research centers around analyzing complex network dynamics applied on social networks. I aim to use computational methods to identify emergent patterns and self-organization in temporal (population-scale) networks. Additionally, I contribute to open knowledge initiatives and decentralized technologies.
+Hi! I'm a PhD candidate in complex networks at Leiden University [Computational Network Science Group](https://www.computationalnetworkscience.org/) and guest researcher at University of Amsterdam as part of [PLANET-NL research group](http://www.planetworks.nl). My research centers around analyzing complex network dynamics applied on social networks. I aim to use computational methods to identify emergent patterns and self-organization in temporal (population-scale) networks. Additionally, I contribute to open knowledge initiatives and decentralized technologies.
 
 
 ## My Research Focus
@@ -22,7 +22,7 @@ My current doctoral research centers on analyzing community dynamics and movemen
 
 My academic path began at The American University in Cairo (AUC), where I earned a Bachelor of Science in Mechatronics, where I also did study abroads at Radboud University and Aarhus University. My undergraduate thesis involved the design of a 3 DOF haptic interface device with assistive force feedback. 
 
-Since I enjoyed the numerical and modeling part the most, I pursued a Master of Science in Computational Science at the Technical University of Munich (TUM). There, I studied simulation, modeling, analysis, and high-performance computing. During my Master's I was also reading a lot about non-linear dynamics and complex systems, which eventually led me down the facinating rabbit-hole that is networks.
+Since I enjoyed the numerical and modeling part the most, I pursued a Master of Science in Computational Science at the Technical University of Munich (TUM). There, I studied simulation, modeling, analysis, and high-performance computing. During my Master's I was also reading a lot about non-linear dynamics and complex systems, which eventually led me down the fascinating rabbit-hole that is networks.
 
 
  <!-- and developing and instructing an Algorithmic Art Course at the Cocoon Culture Centre. -->
